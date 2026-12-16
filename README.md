@@ -21,55 +21,6 @@ La base est conservée séparément sur l'espace de stockage Onyxia Data Lab.
 
 
 
-## Avancement du projet
-
-## Avancement du projet
-
-- [x] Initialisation du projet
-    - [x] Création du dépôt Git
-    - [x] Importation de la base PISA 2022
-    - [x] Récupération du dictionnaire des variables
-    - [x] Définition de la problématique
-
-- [ ] Livrable 1 — 5 janvier 2027
-    - [ ] Recherche bibliographique
-    - [ ] Résumé des références bibliographiques
-    - [ ] Réflexion autour de la problématique
-    - [x] Première sélection des variables
-    - [x] Justification du choix des variables
-    - [x] Première analyse descriptive d'ANXMAT
-    - [ ] Finalisation et relecture du livrable
-
-- [ ] Exploration et préparation des données
-    - [ ] Analyse approfondie des variables sélectionnées
-    - [ ] Étude des valeurs manquantes
-    - [ ] Recherche et comparaison des méthodes de traitement des NA
-    - [ ] Réflexion sur l'échantillonnage et les pondérations
-    - [ ] Nettoyage et prétraitement des données
-    - [ ] Constitution de la base de travail
-
-- [ ] Analyse statistique exploratoire
-    - [ ] Statistiques descriptives approfondies
-    - [ ] Analyse des relations entre les variables
-    - [ ] Étude des corrélations
-    - [ ] Analyses multidimensionnelles
-    - [ ] Sélection finale des variables
-
-- [ ] Modélisation statistique
-    - [ ] Recherche des méthodes adaptées
-    - [ ] Construction des premiers modèles
-    - [ ] Comparaison et sélection des modèles
-    - [ ] Validation et analyse de robustesse
-    - [ ] Interprétation des résultats
-
-- [ ] Finalisation du projet
-    - [ ] Réponse à la problématique
-    - [ ] Discussion des résultats et des limites
-    - [ ] Rédaction du rapport final
-    - [ ] Vérification de la reproductibilité
-    - [ ] Préparation de la présentation orale
-
-
 ## Auteurs
 
 Aenfel GUILLET
