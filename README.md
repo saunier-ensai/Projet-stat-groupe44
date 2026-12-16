@@ -20,6 +20,12 @@ La base est conservée séparément sur l'espace de stockage Onyxia Data Lab.
 ## Packages R
 
 
+## Avancement du projet
+
+Le suivi des tâches et des livrables est disponible dans
+[le suivi du projet](../../issues/1).
+
+
 
 ## Auteurs
 
