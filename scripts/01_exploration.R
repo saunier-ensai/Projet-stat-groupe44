@@ -1,7 +1,11 @@
+# import de la base de données
 data <- readRDS("stu_qqq.rds")
 
 
+# variable d'intêret
 x <- data$ANXMAT
+
+# tableau de stat desc 
 summary(x)
 
 
@@ -47,11 +51,11 @@ stat_desc %>%
 
 
 
-
+# distribution de ANXMAT
 hist(x, col = "steelblue")
 
-?hist
 
+# répartition NA
 pie(table(is.na(x)),
     labels = c("Renseignées : 77,52 %", "Manquantes : 22,48 %"),
     col = c("steelblue", "lightgrey"),
