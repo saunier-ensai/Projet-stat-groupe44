@@ -26,6 +26,40 @@ Le suivi des tâches et des livrables est disponible dans
 [le suivi du projet](../../issues/1).
 
 
+## Installation et environnement R
+
+Le projet utilise `renv` afin de garantir que tous les membres
+utilisent les mêmes versions des packages R.
+
+### Première utilisation
+
+Après avoir cloné le dépôt, ouvrir le projet dans RStudio
+et exécuter :
+
+```r
+install.packages("renv")
+renv::restore()
+```
+
+### Ajout de nouveaux packages
+
+Lors de l'installation d'un nouveau package, actualiser
+les dépendances du projet :
+
+```r
+renv::snapshot()
+```
+
+Penser ensuite à commit et push le fichier `renv.lock`.
+
+### Mise à jour de l'environnement
+
+Après un `git pull`, si le fichier `renv.lock` a été modifié,
+exécuter :
+
+```r
+renv::restore()
+```
 
 ## Auteurs
 

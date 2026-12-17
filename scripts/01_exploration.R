@@ -1,11 +1,16 @@
 # import de la base de données
 data <- readRDS("stu_qqq.rds")
 
+# Exploration générale
+dim(data)
 
-# variable d'intêret
+
+
+########################## LIVRABLE 1 : PREMIERE STAT
+# Variable d'intêret
 x <- data$ANXMAT
 
-# tableau de stat desc 
+# Tableau de stat desc 
 summary(x)
 
 
@@ -49,13 +54,14 @@ stat_desc %>%
   row_spec(0, bold = TRUE) %>%
   save_kable("stat_desc.png", zoom = 3)
 
+# On remarque que l’indice ANXMAT présente une moyenne de 0,23 et une médiane de 0,19 des valeurs assez proches. L’écart-type de 1,15 et l’étendue des valeurs (-2.63 | 2.89) montrent tout de même des différences dans les niveaux d’anxiété des élèves. On observe également un taux de valeurs manquantes assez élevé (22,48 %), qu’il faudra prendre en compte dans la suite de notre étude.
 
 
-# distribution de ANXMAT
+# Distribution de ANXMAT
 hist(x, col = "steelblue")
 
 
-# répartition NA
+# Répartition NA
 pie(table(is.na(x)),
     labels = c("Renseignées : 77,52 %", "Manquantes : 22,48 %"),
     col = c("steelblue", "lightgrey"),
